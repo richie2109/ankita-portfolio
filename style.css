@@ -195,13 +195,14 @@ h1,h2,h3{
 }
 
 .btn-outline{
-  background:transparent;
-  border-color:var(--accent);
-  color:var(--accent);
+  background:var(--accent-2);
+  border-color:var(--accent-2);
+  color:#fff;
   padding:9px 20px;
 }
 .btn-outline:hover{
-  background:rgba(34,211,238,0.1);
+  background:#2563eb;
+  border-color:#2563eb;
   transform:translateY(-2px);
 }
 
