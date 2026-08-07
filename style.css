@@ -701,6 +701,49 @@ main{ position:relative; z-index:1; }
 /* =========================================================
    CONTACT
 ========================================================= */
+#contact{
+  position:relative;
+  overflow:hidden;
+}
+
+.contact-glow{
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  z-index:0;
+}
+
+.contact-glow::before{
+  content:'';
+  position:absolute;
+  top:50%; left:50%;
+  width:900px; height:900px;
+  transform:translate(-50%,-50%);
+  background:conic-gradient(from 0deg, rgba(34,211,238,0.18), rgba(59,130,246,0.12), transparent 40%, rgba(34,211,238,0.18));
+  filter:blur(80px);
+  animation:contactSpin 20s linear infinite;
+}
+
+.contact-glow::after{
+  content:'';
+  position:absolute;
+  inset:0;
+  background-image:radial-gradient(rgba(148,163,184,0.15) 1px, transparent 1px);
+  background-size:28px 28px;
+  mask-image:radial-gradient(ellipse 70% 70% at 50% 50%, black 20%, transparent 75%);
+  opacity:0.5;
+}
+
+@keyframes contactSpin{
+  from{ transform:translate(-50%,-50%) rotate(0deg); }
+  to{ transform:translate(-50%,-50%) rotate(360deg); }
+}
+
+#contact .section-inner{
+  position:relative;
+  z-index:1;
+}
+
 .contact-grid{
   display:grid;
   grid-template-columns:1.3fr 1fr;
