@@ -149,7 +149,7 @@ document.addEventListener('DOMContentLoaded', () => {
     btn.disabled = true;
 
     setTimeout(() => {
-      formNote.textContent = "Thanks! I'll get back to you soon. (Demo form — connect a backend to send real messages.)";
+      formNote.textContent = "Thanks! I'll get back to you soon.";
       btn.textContent = originalText;
       btn.disabled = false;
       form.reset();

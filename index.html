@@ -7,6 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
 </head>
 <body>
 
@@ -47,7 +48,7 @@
   <a href="#projects" class="nav-link">Projects</a>
   <a href="#experience" class="nav-link">Experience</a>
   <a href="#contact" class="nav-link">Contact</a>
-  <a href="#" class="btn btn-outline">Resume</a>
+  <a href="Ankita_Mohapatra_resume.pdf" class="btn btn-outline">Resume</a>
 </div>
 
 <main>
@@ -159,7 +160,7 @@
 
      <div class="skills-grid">
   <div class="skill-card reveal" style="--d:0">
-    <div class="skill-icon">⚛️</div>
+    <div class="skill-icon"><i class="fa-brands fa-react"></i></div>
     <h3>React</h3>
     <p>Hooks, React Router &amp; component-based architecture</p>
       
@@ -171,26 +172,36 @@
       
   </div>
   <div class="skill-card reveal" style="--d:2">
-    <div class="skill-icon">☕</div>
-    <h3>Java &amp; Spring Boot</h3>
-    <p>Building and integrating REST APIs</p>
-  </div>
-  <div class="skill-card reveal" style="--d:3">
-    <div class="skill-icon">🐦</div>
+  <div class="skill-icon"><i class="fa-brands fa-java"></i></div>
+  <h3>Java</h3>
+  <p>Core language for backend development</p>
+</div>
+<div class="skill-card reveal" style="--d:3">
+  <div class="skill-icon"><img src="https://cdn.simpleicons.org/springboot/22D3EE" alt="Spring Boot" style="width:26px; height:26px;" /></div>
+  <h3>Spring Boot</h3>
+  <p>Building and integrating REST APIs</p>
+</div>
+  <div class="skill-card reveal" style="--d:4">
+    <div class="skill-icon"><img src="https://cdn.simpleicons.org/flutter/22D3EE" alt="Flutter" style="width:26px; height:26px;" /></div>
     <h3>Flutter</h3>
     <p>Cross-platform mobile apps with Dart</p>
   </div>
-  <div class="skill-card reveal" style="--d:4">
-    <div class="skill-icon">🗄️</div>
+  <div class="skill-card reveal" style="--d:5">
+    <div class="skill-icon"><img src="https://cdn.simpleicons.org/mysql/22D3EE" alt="MySQL" style="width:26px; height:26px;" /></div>
     <h3>MySQL</h3>
     <p>Relational databases &amp; data management</p>
   </div>
-  <div class="skill-card reveal" style="--d:5">
-    <div class="skill-icon">🔧</div>
-    <h3>Git &amp; REST APIs</h3>
-    <p>Version control, code reviews &amp; API integration</p>
-  </div>
+  <div class="skill-card reveal" style="--d:6">
+  <div class="skill-icon"><i class="fa-brands fa-github"></i></div>
+  <h3>Git</h3>
+  <p>Version control &amp; code reviews</p>
 </div>
+<div class="skill-card reveal" style="--d:7">
+  <div class="skill-icon"><i class="fa-solid fa-plug"></i></div>
+  <h3>REST APIs</h3>
+  <p>API integration &amp; consumption</p>
+</div>
+    </div>
     </div>
   </section>
 
@@ -200,7 +211,7 @@
       <p class="eyebrow reveal">Selected Work</p>
       <h2 class="section-title reveal">Recent <span class="grad-text">Projects.</span></h2>
 
-      <div class="projects-grid">
+    <div class="projects-grid">
 
   <article class="project-card reveal">
     <div class="project-media" style="background:linear-gradient(135deg,#0ea5e9,#1e3a8a)">
@@ -213,9 +224,9 @@
         <span class="tag">ReactJS</span><span class="tag">React Router</span><span class="tag">Spring Boot</span><span class="tag">MySQL</span>
       </div>
       <div class="project-links">
-  <a href="https://github.com/richie2109/virasat-frontend" class="link-arrow" target="_blank" rel="noopener">Frontend →</a>
-  <a href="https://github.com/richie2109/virasat-backend" class="link-arrow" target="_blank" rel="noopener">Backend →</a>
-</div>
+        <a href="https://github.com/richie2109/virasat-frontend" class="link-arrow" target="_blank" rel="noopener">Frontend →</a>
+        <a href="https://github.com/richie2109/virasat-backend" class="link-arrow" target="_blank" rel="noopener">Backend →</a>
+      </div>
     </div>
   </article>
 
@@ -230,14 +241,14 @@
         <span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">REST APIs</span>
       </div>
       <div class="project-links">
-  <a href="https://github.com/richie2109/ai-resume-parser-backend.git" class="link-arrow" target="_blank" rel="noopener">Source →</a>
-</div>
+        <a href="https://github.com/richie2109/ai-resume-parser-backend" class="link-arrow" target="_blank" rel="noopener">Source →</a>
+      </div>
     </div>
   </article>
 
   <article class="project-card reveal">
     <div class="project-media" style="background:linear-gradient(135deg,#38bdf8,#312e81)">
-      <span class="project-emoji">💈</span>
+      <i class="fa-solid fa-scissors project-emoji"></i>
     </div>
     <div class="project-body">
       <h3>Salon Booking App</h3>
@@ -246,8 +257,8 @@
         <span class="tag">Flutter</span><span class="tag">Dart</span><span class="tag">REST APIs</span>
       </div>
       <div class="project-links">
-  <a href="https://github.com/richie2109/SalonSaathi" class="link-arrow" target="_blank" rel="noopener">Source →</a>
-</div>
+        <a href="https://github.com/richie2109/SalonSaathi" class="link-arrow" target="_blank" rel="noopener">Source →</a>
+      </div>
     </div>
   </article>
 
@@ -262,7 +273,11 @@
         <span class="tag">Flutter</span><span class="tag">Dart</span><span class="tag">REST APIs</span>
       </div>
       <div class="project-links">
-  <a href="https://github.com/richie2109/Makemefit" class="link-arrow" target="_blank" rel="noopener">Source →</a>
+        <a href="https://github.com/richie2109/Makemefit" class="link-arrow" target="_blank" rel="noopener">Source →</a>
+      </div>
+    </div>
+  </article>
+
 </div>
     </div>
   </article>
