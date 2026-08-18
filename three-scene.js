@@ -1,5 +1,5 @@
 /* =========================================================
-   THREE.JS — Animated particle network background
+   THREE.JS -  Animated particle network background
    Renders a field of glowing points with connecting lines
    that drift slowly and react to mouse movement / scroll.
 ========================================================= */
